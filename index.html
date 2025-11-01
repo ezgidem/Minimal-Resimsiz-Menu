@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Restaurant Menü</title>
+ <style>
+ body {
+ font-family: Arial, sans-serif;
+ margin: 0;
+ background: #fdfdfd;
+ color: #333;
+ }
+ header {
+ background: #b22222;
+ color: white;
+ padding: 15px;
+ text-align: center;
+ }
+ nav {
+ background: #eee;
+ padding: 10px;
+ text-align: center;
+ position: sticky;
+ top: 0;
+ }
+ nav a {
+ margin: 0 10px;
+ text-decoration: none;
+ font-weight: bold;
+ color: #b22222;
+ }
+ .menu {
+ max-width: 600px;
+ margin: auto;
+ padding: 15px;
+ }
+ .category {
+ margin: 30px 0;
+ scroll-margin-top: 45px; /* Nav bar yüksekliği için boşluk */
+ }
+ .category h2 {
+ border-bottom: 2px solid #b22222;
+ padding-bottom: 5px;
+ color: #b22222;
+ }
+ .item {
+ background: #fff;
+ margin-bottom: 12px;
+ padding: 15px;
+ border-radius: 8px;
+ box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+ }
+ .item h3 {
+ margin: 0 0 5px;
+ }
+ .price {
+ float: right;
+ color: #b22222;
+ font-weight: bold;
+ }
+ @media (max-width: 480px) {
+ .price { float: none; display: block; margin-top: 5px; }
+ }
+ </style>
+</head>
+<body>
+ <header>
+ <h1>Tadım Restaurant</h1>
+ <p>Lezzetin Adresi</p>
+ </header>
+
+ <!-- Menü Kategorileri -->
+ <nav>
+ <a href="#corba">Çorbalar</a>
+ <a href="#ana">Ana Yemekler</a>
+ <a href="#makarna">Makarnalar</a>
+ <a href="#tatli">Tatlılar</a>
+ <a href="#icecek">İçecekler</a>
+ </nav>
+
+ <div class="menu">
+ <!-- Çorbalar -->
+ <div id="corba" class="category">
+ <h2>Çorbalar</h2>
+ <div class="item">
+ <h3>Mercimek Çorbası <span class="price">80₺</span></h3>
+ </div>
+ <div class="item">
+ <h3>Ezogelin Çorbası <span class="price">85₺</span></h3>
+ </div>
+ </div>
+
+ <!-- Ana Yemekler -->
+ <div id="ana" class="category">
+ <h2>Ana Yemekler</h2>
+ <div class="item">
+ <h3>Izgara Tavuk <span class="price">160₺</span></h3>
+ </div>
+ <div class="item">
+ <h3>Köfte <span class="price">170₺</span></h3>
+ </div>
+ </div>
+
+ <!-- Makarnalar -->
+ <div id="makarna" class="category">
+ <h2>Makarnalar</h2>
+ <div class="item">
+ <h3>Spagetti <span class="price">120₺</span></h3>
+ </div>
+ <div class="item">
+ <h3>Alfredo <span class="price">140₺</span></h3>
+ </div>
+ </div>
+
+ <!-- Tatlılar -->
+ <div id="tatli" class="category">
+ <h2>Tatlılar</h2>
+ <div class="item">
+ <h3>Cheesecake <span class="price">90₺</span></h3>
+ </div>
+ <div class="item">
+ <h3>Tiramisu <span class="price">95₺</span></h3>
+ </div>
+ </div>
+
+ <!-- İçecekler -->
+ <div id="icecek" class="category">
+    <h2>İçecekler</h2>
+    <div class="item">
+    <h3>Kola <span class="price">90₺</span></h3>
+    </div>
+    <div class="item">
+    <h3>Ayran <span class="price">95₺</span></h3>
+    </div>
+    </div>
+ </div>
+</body>
+</html>
